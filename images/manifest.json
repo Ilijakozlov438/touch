@@ -5,11 +5,11 @@
     "height": 261,
     "sourceHash": "42c4ca9e4c4db892aca9c6de61cedb09068091bc4a343baf307871b1142b8158"
   },
-  "images/hero-storefront.webp": {
-    "src": "images/hero-storefront.webp",
-    "width": 956,
-    "height": 1280,
-    "sourceHash": "e900cd3cfd1b2aff4869b5025dcd7a975c318b5c6c9e907e4abea4bf09988101"
+  "images/hero-interior-2026-12.webp": {
+    "src": "images/hero-interior-2026-12.webp",
+    "width": 1600,
+    "height": 900,
+    "sourceHash": "f75f67315a8e5b6ce7afaf04c99810d879c54f08ff3a1d8af412d9925f537411"
   },
   "images/ksenia.png": {
     "src": "images/web/ksenia.webp",
@@ -28,6 +28,36 @@
     "width": 960,
     "height": 1200,
     "sourceHash": "c10739e06114484e71c20cd806fffaf9fab39937e6518e94b03597a4adaa050f"
+  },
+  "images/about-palette.webp": {
+    "src": "images/about-palette.webp",
+    "width": 960,
+    "height": 1280,
+    "sourceHash": "ed5ef2264dda9247b55e4063be7744c91ab6388551316969d35c59e7db4611bb"
+  },
+  "images/about-reception.webp": {
+    "src": "images/about-reception.webp",
+    "width": 1600,
+    "height": 1200,
+    "sourceHash": "da3beab7d130c572cac593912210b9bd50d24f7e3dbb1c284234265b82e062d0"
+  },
+  "images/about-workstation.webp": {
+    "src": "images/about-workstation.webp",
+    "width": 1600,
+    "height": 1200,
+    "sourceHash": "d164f5d725bf1e3f45a10ce27e992765a20f37ddb7464d6ccff6912ca6267f5b"
+  },
+  "images/about-polishes.webp": {
+    "src": "images/about-polishes.webp",
+    "width": 960,
+    "height": 1280,
+    "sourceHash": "bc1eac167daecb4fa50930643b6b0058b6d8b3849e901535eadb6aea0ba0e215"
+  },
+  "images/about-sterilizer.webp": {
+    "src": "images/about-sterilizer.webp",
+    "width": 960,
+    "height": 1280,
+    "sourceHash": "7460b05354c60d5227529a50cc10fc2b4cd4ad3b929de9c7b3301999cc53562a"
   },
   "images/salon.png": {
     "src": "images/web/salon.webp",
@@ -58,6 +88,30 @@
     "width": 720,
     "height": 1280,
     "sourceHash": "4b503de8007aba0ed4f907a4926380e712624627af26b44a1ec299d61a9b1a8e"
+  },
+  "images/celtis-pharm.webp": {
+    "src": "images/celtis-pharm.webp",
+    "width": 446,
+    "height": 302,
+    "sourceHash": "adfba9b23cafe2d09a3efbedcf01d6830c5c7c81907fc3dda6ad5cb50cafaa71"
+  },
+  "images/celtis-pedia.webp": {
+    "src": "images/celtis-pedia.webp",
+    "width": 390,
+    "height": 390,
+    "sourceHash": "6b7f7756556cc30c78712c38df3de460bf6be689284e0f2a9888dd74263953cb"
+  },
+  "images/partner-products.webp": {
+    "src": "images/partner-products.webp",
+    "width": 960,
+    "height": 1280,
+    "sourceHash": "6d43f10c86dc97ccdcdbffa2a1fbcf8ecb2433b59e989cb7a57b480739ad398b"
+  },
+  "images/partner-cards.webp": {
+    "src": "images/partner-cards.webp",
+    "width": 960,
+    "height": 1280,
+    "sourceHash": "a5ba9ac55dd70f475298327244cfe3d2fbb1ff381b2de378c16610f749a95cc7"
   },
   "images/manikir-obican1.jpg": {
     "src": "images/web/manikir-obican1.webp",

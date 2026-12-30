@@ -557,6 +557,17 @@ img { max-width: 100%; display: block; }
   color: var(--ink-500);
 }
 
+/* Keep the complete landscape interior photograph visible above the studio caption. */
+.hero-card.hero-card--interior { aspect-ratio: auto; }
+.hero-card--interior .hero-photo { display: block; height: auto; }
+.hero-card--interior .hero-card-inner {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  margin: -14px 16px -20px -24px;
+}
+
 /* =========================================================
    FEATURES
    ========================================================= */
@@ -824,6 +835,10 @@ img { max-width: 100%; display: block; }
 }
 .salon-slide.is-active { opacity: 1; visibility: visible; }
 .salon-slide img { width: 100%; height: 100%; object-fit: cover; }
+.about-reception { object-position: 9% center; }
+.about-workstation { object-position: 40% center; }
+.about-photo .carousel-dots { width: min(300px, calc(100% - 24px)); }
+.about-photo .carousel-dot { flex: 1; height: 38px; }
 .salon-carousel::before { z-index: 1; }
 .salon-carousel .about-photo-badge { z-index: 1; bottom: 80px; }
 .carousel-arrow {
@@ -953,6 +968,57 @@ html:not(.js) .salon-carousel .carousel-dots { display: none; }
   color: var(--blue-400);
   font-size: 1.4rem;
   line-height: 1;
+}
+
+.partners {
+  background: linear-gradient(115deg, var(--surface-2), var(--blue-50));
+}
+.partners-layout {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 56px;
+  align-items: center;
+}
+.partners-intro h2 { font-size: clamp(2rem, 4vw, 3rem); }
+.partners-intro p { color: var(--ink-700); font-size: 1rem; line-height: 1.85; }
+.partner-logos {
+  display: grid;
+  grid-template-columns: 1fr 1px 1fr;
+  align-items: center;
+  justify-items: center;
+  max-width: 440px;
+  margin-top: 28px;
+  padding: 22px 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: white;
+}
+.partner-logos::before {
+  content: "";
+  grid-area: 1 / 2;
+  width: 1px;
+  height: 75%;
+  background: var(--line-strong);
+}
+.partner-logos img { width: min(76%, 154px); height: auto; }
+.partner-logos img:last-child { width: min(55%, 112px); border-radius: 50%; }
+.partner-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(10px, 2vw, 22px);
+}
+.partner-photos img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: clamp(14px, 2vw, var(--radius-lg));
+  box-shadow: var(--shadow);
+}
+.partner-photos img:last-child { margin-top: 12%; }
+@media (max-width: 900px) {
+  .partners-layout { grid-template-columns: 1fr; gap: 32px; max-width: 640px; text-align: center; }
+  .partner-logos { margin: 24px auto 0; padding: 16px 0; }
 }
 
 /* =========================================================
@@ -1713,6 +1779,7 @@ html:not(.js) .salon-carousel .carousel-dots { display: none; }
   .hero-card { max-width: 380px; aspect-ratio: 4 / 5; border-top-right-radius: 80px; }
   .hero-card::before { border-top-right-radius: 94px; }
   .hero-card-inner { left: 12px; right: 12px; padding: 16px; }
+  .hero-card--interior .hero-card-inner { left: auto; right: auto; margin: -10px 10px -20px; }
   .hero-card-quote { font-size: 1.05rem; }
   .hero-card-loc { font-size: .6rem; letter-spacing: .04em; white-space: nowrap; }
 
